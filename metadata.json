@@ -1,0 +1,6 @@
+{
+  "name": "ScaleX Admin Dashboard",
+  "description": "Premium SaaS Admin Dashboard and CRM growth kit for ScaleX Business Growth Kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
